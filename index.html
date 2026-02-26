@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le KHALIF</title>
+    <link rel="stylesheet" href="khalifcss.css">
+</head>
+<body>
+    <header>
+                <div class="container">
+            <nav>
+                <a href="#" class="logo"><i class="fas fa-bread-slice"></i> Le Khalif🥖</a>
+                <div class="nav-links" id="navLinks">
+                    <a href="#accueil" onclick="toggleMenu()">Accueil🎫</a>
+                    <a href="#histoire" onclick="toggleMenu()">Notre Histoire⚖</a>
+                    <a href="#produits" onclick="toggleMenu()">Nos Produits🥨🍞</a>
+                    <a href="#infos" onclick="toggleMenu()">Infos & Contact☎</a>
+                </div>
+                <div class="mobile-menu-btn" onclick="toggleMenu()">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <section id="accueil">
+        <div class="container hero-content">
+            <h1>Le Boulangerie Patisserie <u>LE KHALIF</u> </h1>
+            <p>Bienvenue à la Boulangerie Le Khalif. Des pains levés au levain naturel, des produits purrement délicieuses et des pâtisseries faites avec amour chaque matin.</p>
+            <a href="#produits" class="btn btn-primary">Découvrir nos Délices</a>
+        </div>
+    </section>
+                
+       <!-- Notre Histoire / A Propos -->
+    <section id="histoire">
+        <div class="container">
+            <div class="section-title">
+                <h2>L'Histoire du Khalif</h2>
+                <p>Plus qu'une boulangerie, une passion transmise de génération en génération.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Artisanat & Passion</h3>
+                    <p>Depuis son ouverture, la Boulangerie <strong>Le Khalifest creer par MAFOUDJI NDONG aujourdhui gerer par MANSOUR NDONG.</strong>  Nous croyons que le bon pain demande du temps et de la passion. C'est pourquoi nous travaillons nos pâtures sur levain naturel, reposées lentement pour développer tous les arômes.</p>
+                    <p style="margin-top:15px;">Nos ingrédients sont simples et nobles : farines certifiés, un environnement saine et propre. Chaque viennoiserie est façonnée à la main pour garantir un croustillant incomparable et un moelleux parfait.</p>
+                    
+                    <div class="features">
+                        <div class="feature-item">
+                            <i class="fas fa-wheat"></i>
+                            <span>50% Artisanal</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-leaf"></i>
+                            <span>Farinage leger</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-fire"></i>
+                            <span>Cuisson sur four</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-img">
+                    <!-- Image de boulanger au travail -->
+                    <img src="IMG-20260203-WA0038.jpg" alt="Boulanger façonnant le pain">
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <section id="produits">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nos Créations</h2>
+                <p>Une sélection de nos meilleures sorties du four.</p>
+            </div>
+
+            <!-- Filtres (Visuels pour la démo) -->
+            <div class="product-filters">
+                <button class="filter-btn active">Tout</button>
+                <button class="filter-btn">Pains</button>
+                <button class="filter-btn">Pâtisseries</button>
+            </div>
+
+            <div class="products-grid">
+                <!-- Produit 1 -->
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="IMG-20260203-WA0024.jpg" alt="Baguette Tradition">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Pains</span>
+                        <h4 class="product-title">Le pain fendu</h4>
+                        <div class="product-price">150fr</div>
+                    </div>
+                </div>
+
+                <!-- Produit 2 -->
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="IMG-20260203-WA0023.jpg" alt="Croissant au beurre">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Patisserie</span>
+                        <h4 class="product-title">pains sucré</h4>
+                        <div class="product-price">100fr</div>
+                    </div>
+                </div>
+
+                <!-- Produit 3 -->
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="IMG-20260203-WA0030.jpg" alt="Pain Complet">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Pains</span>
+                        <h4 class="product-title">Pains croustillant</h4>
+                        <div class="product-price">150fr</div>
+                    </div>
+                </div>
+
+                <!-- Produit 4 -->
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="IMG-20260203-WA0035.jpg" alt="Éclair au chocolat">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Pains</span>
+                        <h4 class="product-title">petit pains simples</h4>
+                        <div class="product-price">100fr</div>
+                    </div>
+                </div>
+
+                <!-- Produit 5 -->
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="IMG-20260203-WA0022.jpg" alt="Pain aux céréales">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Patisserie</span>
+                        <h4 class="product-title">pains au lait</h4>
+                        <div class="product-price">100fr</div>
+                    </div>
+                </div>
+
+                <!-- Produit 6 -->
+                <div class="product-card">
+                    <div class="product-img-wrapper">
+                        <img src="IMG-20260203-WA0033.jpg" alt="Pain classic">
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Pâtisserie</span>
+                        <h4 class="product-title">Pains simples</h4>
+                        <div class="product-price">175fr</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="#contact" class="btn btn-outline">Commander pour un événement</a>
+            </div>
+        </div>
+    </section>
+
+       <!-- Horaires et Infos Pratiques -->
+    <section id="infos">
+        <div class="container info-container">
+            <!-- Horaires -->
+            <div class="info-block">
+                <h3>Horaires d'Ouverture</h3>
+                <table class="hours-table">
+                    <tbody>
+                        <tr>
+                            <td>Lundi - Vendredi</td>
+                            <td>06:30 - 14:30</td>
+                        </tr>
+                        <tr>
+                            <td>Samedi</td>
+                            <td>07:00 - 13:00</td>
+                        </tr>
+                        <tr>
+                            <td>Dimanche</td>
+                            <td>07:00 - 13:00</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <div style="margin-top: 20px; font-style: italic; color: var(--secondary-color);">
+                    <i class="fas fa-info-circle"></i> Fermeture le Dimanche après-midi.
+                </div>
+            </div>
+
+            <!-- Contact -->
+            <div class="info-block">
+                <h3>Nous Contacter</h3>
+                <ul class="contact-list">
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <strong>Adresse :</strong><br>
+                            Adéane santoh<br>
+                            Adéane, Casamance
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <strong>Téléphone :</strong><br>
+                            77 542 23 18
+                        </div>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <strong>Email :</strong><br>
+                            <a href="mailto:boulangerielekhalif@gmail.com">boulangerielekhalif@gmail.com</a>
+                        </div>
+                    </li>
+                </ul>
+                <div class="map-wrapper">
+                    <div class="map-placeholder">
+                        Carte Interactive (Google Maps)
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Footer -->
+    <footer>
+        <div class="container">
+            <span class="footer-logo">Le Khalif</span>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+            <div class="copyright">
+                &copy; 2022 Boulangerie Le Khalif. Tous droits réservés. <br>
+                <span style="font-size: 0.8rem; opacity: 0.6;">Créé pour vent en ligne.</span>
+            </div>
+        </div>
+    </footer>
+       <!-- Script pour le menu mobile -->
+    <script>
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
